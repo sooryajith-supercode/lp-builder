@@ -12,7 +12,8 @@
 
 # env files (keep secrets out of git)
 .env
-.env*.local
+.env.*
+.env.example
 
 # debug
 npm-debug.log*
