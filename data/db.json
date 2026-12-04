@@ -1,0 +1,128 @@
+{
+  "site": {
+    "name": "",
+    "companyName": "SUPERCODE®",
+    "logoUrl": "",
+    "website": "https://supercode.in/",
+    "description": "Supercode is a website design and development agency headquartered in Bangalore, India. We are a specialized studio built for B2B enterprises whose digital presence has to carry real commercial weight. We design and engineer custom websites (no templates, no page builders, no compromises on performance) for organizations where precision, scale and credibility are non-negotiable. Our work spans brand-defining marketing sites, complex multi-region platforms, design systems that keep global teams consistent, and answer engine optimization for a search landscape that no longer ends at blue links.",
+    "services": "Website Design, Web Development, Brand & Visual Identity, UI/UX Design, Responsive Design, Design Systems, Answer Engine Optimization",
+    "audience": "B2B enterprises, manufacturers, research institutions, deep-tech and space companies, clinical and energy businesses, logistics operators, fast-moving SaaS teams",
+    "tone": "Professional, precise, high-standard, longevity-focused",
+    "contactEmail": "contact@supercode.in",
+    "phone": "",
+    "address": "SUPERCODE DESIGN PVT. LTD.\nSecond Floor, J K Embassy\nNo 3, Sundaramurthy Road\nCox Town, Bengaluru\nKarnataka – 560005, India.",
+    "socials": "https://www.linkedin.com/company/supercode-in\nhttps://www.youtube.com/@supercode.design/shorts"
+  },
+  "typography": {
+    "headingFont": "Inter",
+    "bodyFont": "Inter",
+    "colors": {
+      "primary": "#002349",
+      "secondary": "#957C3D",
+      "background": "#FFFFFF",
+      "text": "#1A1A1A"
+    },
+    "radius": 8
+  },
+  "blocks": [
+    {
+      "id": "blk_navbar",
+      "name": "Navbar",
+      "type": "navbar",
+      "global": true,
+      "position": "top",
+      "updatedAt": "2026-12-04T06:08:08.226Z",
+      "tree": [
+        {
+          "id": "2odTn8BK",
+          "type": "section",
+          "layout": "plain",
+          "variant": "neutral",
+          "children": [
+            {
+              "id": "ekqVrulD",
+              "type": "div",
+              "columns": 2,
+              "children": [
+                {
+                  "id": "Kn5IaSvI",
+                  "type": "h3",
+                  "text": "[Company name]"
+                },
+                {
+                  "id": "qwhqsQd9",
+                  "type": "button",
+                  "text": "Contact us",
+                  "href": "#contact",
+                  "variant": "primary"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blk_footer",
+      "name": "Footer",
+      "type": "footer",
+      "global": true,
+      "position": "bottom",
+      "updatedAt": "2026-12-04T06:08:08.227Z",
+      "tree": [
+        {
+          "id": "Rbb46QrF",
+          "type": "section",
+          "layout": "plain",
+          "variant": "primary",
+          "children": [
+            {
+              "id": "uDyM3Q8y",
+              "type": "p",
+              "text": "© [Year] [Company name]. All rights reserved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blk_footnote",
+      "name": "Footnote",
+      "type": "footnote",
+      "global": false,
+      "position": "bottom",
+      "updatedAt": "2026-12-04T06:08:08.227Z",
+      "tree": [
+        {
+          "id": "oLKHcvtb",
+          "type": "section",
+          "layout": "plain",
+          "variant": "neutral",
+          "children": [
+            {
+              "id": "wm8BQaLL",
+              "type": "p",
+              "text": "[Disclaimer or footnote text]"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "id": "pg_opj1dOU9Yq",
+      "name": "Marketing landing page",
+      "slug": "marketing-landing-page",
+      "type": "landing",
+      "status": "published",
+      "live": false,
+      "draft": [],
+      "published": [],
+      "previewToken": "dgZQyKLEy2E4y4-h1ccpnWGS",
+      "visits": 0,
+      "createdAt": "2026-12-04T06:08:35.549Z",
+      "updatedAt": "2026-12-04T06:56:37.155Z"
+    }
+  ]
+}
